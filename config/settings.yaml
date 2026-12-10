@@ -1,0 +1,64 @@
+capture:
+  monitor_index: 1
+  scoreboard_region:
+    left: 0
+    top: 1287
+    width: 2559
+    height: 312
+  action_region:
+    left: 0
+    top: 77
+    width: 2559
+    height: 1250
+  poll_fps: 12.0
+  diff_threshold: 0.015
+  settle_ms: 45
+  min_extract_interval_sec: 0.6
+  ring_buffer_seconds: 6.0
+  ring_buffer_fps: 5.0
+  ring_buffer_width: 384
+  action_lookback_sec: 4.0
+  action_end_offset_sec: 0.7
+  target_window_title: null
+match:
+  format: T20
+  total_overs: 20
+  live_feed_url: null
+  live_feed_poll_sec: 2.5
+llm:
+  provider: gemini
+  vision_model: gemini-flash-lite-latest
+  commentary_model: gemini-flash-lite-latest
+  analyst_model: gemini-flash-lite-latest
+  fallback_models:
+  - gemini-2.5-flash-lite
+  - gemini-3.1-flash-lite
+  - gemini-2.5-flash
+  attach_action_frames: smart
+  max_action_frames: 2
+  request_timeout_sec: 15.0
+commentary:
+  mode: dual
+  style: energetic_broadcast
+  language: English
+  max_words_ball: 14
+  max_words_over: 28
+  max_words_ambient: 15
+  anti_repetition_window: 8
+  min_seconds_between_calls: 0.5
+  commentate_dot_balls: true
+  continuous_chatter: true
+  ambient_idle_sec: 0.0
+  ambient_min_gap_sec: 2.0
+  ambient_attach_frame: true
+tts:
+  provider: qwen3
+  qwen3_model: Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
+  qwen3_play_by_play_speaker: Ryan
+  qwen3_analyst_speaker: Aiden
+  qwen3_chunk_size: 2
+  play_by_play_voice: 0.55*bm_fable+0.45*am_fenrir
+  analyst_voice: bm_daniel
+  kokoro_lang: en-gb
+  kokoro_speed: 1.16
+  drop_stale_low_priority: true

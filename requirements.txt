@@ -1,0 +1,15 @@
+mss>=10.0.0
+numpy>=2.0.0
+opencv-python>=4.10.0
+pillow>=11.0.0
+pydantic>=2.10.0
+PyYAML>=6.0.2
+httpx>=0.28.0
+python-dotenv>=1.0.0
+kokoro-onnx>=0.6.0
+faster-qwen3-tts>=0.5.0
+rapidocr-onnxruntime>=1.4.0
+winocr>=0.0.15
+edge-tts>=7.0.0
+miniaudio>=1.60
+pytest>=8.0.0
